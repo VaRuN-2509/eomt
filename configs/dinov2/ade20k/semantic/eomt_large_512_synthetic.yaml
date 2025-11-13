@@ -19,9 +19,11 @@ data:
   init_args:
     path: "/home/altair/nas/datasets/ade20k/ADE20K_Synthetic"
     batch_size: 16
-    num_workers: 8
+    num_workers: 0
     img_size: [512, 512]
     num_classes: 150
-    val_ratio: 0.1
+
     color_jitter_enabled: true
     scale_range: [0.5, 2.0]
+
+

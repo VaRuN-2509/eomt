@@ -59,6 +59,7 @@ class ADE20KSemantic(LightningDataModule):
         return masks, labels, [False for _ in range(len(masks))]
 
     def setup(self, stage: Union[str, None] = None) -> LightningDataModule:
+        breakpoint()
         dataset_kwargs = {
             "img_suffix": ".jpg",
             "target_suffix": ".png",
@@ -86,6 +87,7 @@ class ADE20KSemantic(LightningDataModule):
         return self
 
     def train_dataloader(self):
+        breakpoint()
         dataset = self.train_dataset
 
         return DataLoader(

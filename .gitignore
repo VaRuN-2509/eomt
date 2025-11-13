@@ -1,4 +1,6 @@
 *.ckpt
+adesynth/
+*.csv
 
 _site/
 lightning_logs/
